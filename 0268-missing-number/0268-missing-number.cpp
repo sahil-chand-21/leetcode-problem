@@ -1,14 +1,14 @@
 class Solution {
 public:
-    int missingNumber(vector<int>& nums) { // cane be done by sorting also
-    
-         int x=nums.size();
-        int ans=x;
-        for(int i=0;i<x;i++){
-            ans= ans^i^nums[i]; // two xor  i ^elem^ //smjhoo
+    int missingNumber(vector<int>& nums) {
+        //   one optimized approach is that we can use sum
+        // sum of n natural number - nums of number of array
+        int n =nums.size();
+        int sum2=0;
+        int sum =(n * (n+1))/2;
+        for(auto i :nums){
+            sum2=sum2+i;
         }
-        return ans;
-        
+        return sum-sum2;
     }
-        
 };
