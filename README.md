@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0283-move-zeroes](https://github.com/sahil-chand-21/leetcode-problem/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/sahil-chand-21/leetcode-problem/tree/main/0344-reverse-string/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
