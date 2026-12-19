@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sahil-chand-21/leetcode-problem/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sahil-chand-21/leetcode-problem/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1929-concatenation-of-array](https://github.com/sahil-chand-21/leetcode-problem/tree/main/1929-concatenation-of-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahil-chand-21/leetcode-problem/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sahil-chand-21/leetcode-problem/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -43,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/sahil-chand-21/leetcode-problem/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/sahil-chand-21/leetcode-problem/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/sahil-chand-21/leetcode-problem/tree/main/0344-reverse-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahil-chand-21/leetcode-problem/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
@@ -75,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/sahil-chand-21/leetcode-problem/tree/main/0020-valid-parentheses/) | Easy |
 | [0058-length-of-last-word](https://github.com/sahil-chand-21/leetcode-problem/tree/main/0058-length-of-last-word/) | Easy |
 | [0344-reverse-string](https://github.com/sahil-chand-21/leetcode-problem/tree/main/0344-reverse-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahil-chand-21/leetcode-problem/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3498-reverse-degree-of-a-string/) | Easy |
