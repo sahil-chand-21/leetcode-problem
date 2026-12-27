@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
 | [3870-count-commas-in-range](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3870-count-commas-in-range/) | Easy |
+| [3894-traffic-signal-color](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sahil-chand-21/leetcode-problem/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +85,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3498-reverse-degree-of-a-string](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/sahil-chand-21/leetcode-problem/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
